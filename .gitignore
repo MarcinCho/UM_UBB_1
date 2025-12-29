@@ -1,0 +1,7 @@
+.venv
+*.pdf
+*.csv
+*lab*
+*LAB*
+ZAD1/
+*.docx
