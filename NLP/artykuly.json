@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "title": "Wielka inwestycja amerykańskiego giganta w Polsce",
+        "date": "2023-10-15",
+        "category": "Gospodarka",
+        "content": "Wczoraj w Katowicach premier Donald Tusk spotkał się z dyrektorem generalnym firmy Intel, Patem Gelsingerem. Amerykański koncern ogłosił, że wybuduje nowoczesną fabrykę procesorów pod Wrocławiem. Inwestycja warta jest 4,6 miliarda dolarów. Budowa ma się zakończyć w 2027 roku. Minister Cyfryzacji Krzysztof Gawkowski podkreślił, że to szansa dla Politechniki Wrocławskiej na nowe projekty badawcze."
+    },
+    {
+        "id": 2,
+        "title": "Zmiany w zarządzie Orlenu",
+        "date": "2024-02-01",
+        "category": "Biznes",
+        "content": "Rada Nadzorcza PKN Orlen odwołała Daniela Obajtka z funkcji prezesa zarządu. Decyzja wchodzi w życie z dniem 5 lutego. Według doniesień 'Dziennika Gazety Prawnej', tymczasowym następcą może zostać Witold Literacki. Giełda Papierów Wartościowych w Warszawie zareagowała wzrostem akcji spółki o 2,5 procent."
+    },
+    {
+        "id": 3,
+        "title": "Sukces Igi Świątek w Paryżu",
+        "date": "2024-06-10",
+        "category": "Sport",
+        "content": "Iga Świątek po raz kolejny udowodniła swoją dominację na kortach Rolanda Garrosa. W finale French Open Polka pokonała Jasmine Paolini. To już czwarty triumf raszynianki w tym turnieju wielkoszlemowym. Mecz oglądał z trybun Robert Lewandowski wraz z żoną Anną. Kolejnym celem tenisistki są Igrzyska Olimpijskie."
+    },
+    {
+        "id": 4,
+        "title": "Nowa wystawa w Muzeum Narodowym",
+        "date": "2023-11-20",
+        "category": "Kultura",
+        "content": "Muzeum Narodowe w Krakowie zaprasza na wystawę prac Jana Matejki. Wernisaż odbędzie się w najbliższy piątek w Gmachu Głównym. Dyrektor placówki, Andrzej Szczerski, poinformował, że sprowadzono dzieła z Luwru oraz z kolekcji prywatnych w Chicago. Patronat nad wydarzeniem objęło Ministerstwo Kultury i Dziedzictwa Narodowego."
+    },
+    {
+        "id": 5,
+        "title": "Kosmiczne plany Elona Muska",
+        "date": "2025-01-04",
+        "category": "Technologia",
+        "content": "SpaceX przeprowadziło udany start rakiety Starship z bazy w Teksasie. Elon Musk zapowiedział na portalu X (dawniej Twitter), że pierwsza załogowa misja na Marsa może wystartować już w 2029 roku. NASA bacznie przygląda się postępom firmy, planując misję Artemis."
+    }
+]
